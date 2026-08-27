@@ -7,7 +7,7 @@
 - 👯 **I’m looking to collaborate on:** Open-source terminal utilities, suckless software, and automation scripts.
 - 🤔 **I’m looking for help with:** Optimizing embedded system deployments and cross-compilation environments.
 - 💬 **Ask me about:** Why GUI metrics can be bloat, reading hardware sensors or performance optimization.
-- 📫 **How to reach me:** echo "remus.dia@outlook.com"
+- 📫 **How to reach me:** echo "cmVtdXMuZGlhQG91dGxvb2suY29t" | base64 -d
 - 😄 **Pronouns:** he / him
 - ⚡ **Fun fact:** I prefer writing single-file C++ telemetry services that render raw ASCII/ANSI graphs directly in the terminal over setting up heavy monitoring suites.
 
