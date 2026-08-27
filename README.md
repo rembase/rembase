@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there 👋 I'm Remus
 
-<!--
-**finalsecond/finalsecond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`g++ -O3 -std=c++20` & Arch Linux enthusiast. Building headless micro-tools, optimizing workflows, and tinkering with hardware.
 
-Here are some ideas to get you started:
+- 🔭 **I’m currently working on:** Lightweight, data-driven web applications and mapping custom data layers.
+- 🌱 **I’m currently learning:** Modern C++20/C++23 features, POSIX system programming, and low-overhead architectures.
+- 👯 **I’m looking to collaborate on:** Open-source terminal utilities, suckless software, and automation scripts.
+- 🤔 **I’m looking for help with:** Optimizing embedded system deployments and cross-compilation environments.
+- 💬 **Ask me about:** Why GUI metrics can be bloat, reading hardware sensors or performance optimization.
+- 📫 **How to reach me:** echo "remus.dia@outlook.com"
+- 😄 **Pronouns:** he / him
+- ⚡ **Fun fact:** I prefer writing single-file C++ telemetry services that render raw ASCII/ANSI graphs directly in the terminal over setting up heavy monitoring suites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Stack
+```json
+{
+  "philosophy": "Relentless execution. Find a way to deliver.",
+  "languages": ["C++", "JavaScript", "Bash", "Others"],
+  "environment": ["Arch Linux", "Wayland", "Hyprland"]
+}
+```
+
+---
